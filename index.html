@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Musyawarah Ketatanegaraan Islam - Ebook Site</title>
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        /* Navbar container */
+        .navbar {
+            background-color: #1a365d;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+            z-index: 1000;
+        }
+        
+        /* Navigation links */
+        .navbar ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+        }
+        
+        .navbar li {
+            float: left;
+        }
+        
+        .navbar li a, .dropbtn {
+            display: inline-block;
+            color: white;
+            text-align: center;
+            padding: 14px 20px;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            transition: background-color 0.2s;
+        }
+        
+        .navbar li a:hover, .dropdown:hover .dropbtn {
+            background-color: #2b6cb0;
+        }
+        
+        /* Dropdown menu structure */
+        .dropdown {
+            display: inline-block;
+            position: relative;
+        }
+        
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #ffffff;
+            min-width: 280px;
+            box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+            z-index: 1001;
+            border-radius: 0 0 4px 4px;
+            border-top: 3px solid #2b6cb0;
+        }
+        
+        .dropdown-content a {
+            color: #2d3748 !important;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+            text-align: left !important;
+            border-bottom: 1px solid #edf2f7;
+            font-size: 13px !important;
+            line-height: 1.4;
+        }
+        
+        .dropdown-content a:last-child {
+            border-bottom: none;
+        }
+        
+        .dropdown-content a:hover {
+            background-color: #edf2f7;
+            color: #1a365d !important;
+        }
+        
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+        
+        /* Iframe container stretching to full remaining space */
+        .iframe-container {
+            flex: 1;
+            width: 100%;
+            border: none;
+            background: #fafafa;
+        }
+        
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <ul>
+            <li><a href="cover.html" target="contentFrame">Home (Cover)</a></li>
+<li><a href="kata_pengantar.html" target="contentFrame">Kata Pengantar</a></li>
+<li class="dropdown">
+    <a href="#" class="dropbtn">BAB I &thinsp;▼</a>
+    <div class="dropdown-content">
+        <a href="bab1_a.html" target="contentFrame">Musyawarah Nabi dalam Pengambilan Keputusan Publik</a>
+        <a href="bab1_b.html" target="contentFrame">Batas Ketaatan kepada Pemimpin dalam Perspektif Syariat</a>
+        <a href="bab1_c.html" target="contentFrame">Tanggung Jawab Kepemimpinan dan Prinsip Akuntabilitas</a>
+        <a href="bab1_d.html" target="contentFrame">Kriteria Pemimpin Ideal dan Etika Ketaatan Politik</a>
+        <a href="bab1_e.html" target="contentFrame">Kepemimpinan yang Lembut dan Berorientasi pada Kemaslahatan</a>
+    </div>
+</li>
+<li class="dropdown">
+    <a href="#" class="dropbtn">BAB II &thinsp;▼</a>
+    <div class="dropdown-content">
+        <a href="bab2_a.html" target="contentFrame">Nasihat sebagai Pilar Etika Kepemimpinan dan Pemerintahan</a>
+        <a href="bab2_b.html" target="contentFrame">Keberanian Moral Mengkritik Penguasa Zalim</a>
+        <a href="bab2_c.html" target="contentFrame">Larangan Pengkhianatan Amanah dalam Kepemimpinan</a>
+        <a href="bab2_d.html" target="contentFrame">Kewajiban Pemimpin untuk Bersungguh-sungguh Melayani Rakyat</a>
+        <a href="bab2_e.html" target="contentFrame">Larangan Ambisi Jabatan dalam Rekrutmen Kepemimpinan</a>
+    </div>
+</li>
+<li class="dropdown">
+    <a href="#" class="dropbtn">BAB III &thinsp;▼</a>
+    <div class="dropdown-content">
+        <a href="bab3_a.html" target="contentFrame">Prinsip Kebersamaan (al-Jamā‘ah) dalam Tata Kelola Umat</a>
+        <a href="bab3_b.html" target="contentFrame">Kesabaran Politik dan Larangan Memecah Persatuan</a>
+        <a href="bab3_c.html" target="contentFrame">Bahaya Penyerahan Jabatan kepada yang Tidak Kompeten</a>
+        <a href="bab3_d.html" target="contentFrame">Otoritas Kolektif dan Konsensus Umat dalam Islam</a>
+        <a href="bab3_e.html" target="contentFrame">Sikap terhadap Pemimpin Zalim tanpa Pemberontakan</a>
+    </div>
+</li>
+<li><a href="daftar_pustaka.html" target="contentFrame">Daftar Pustaka</a></li>
+
+        </ul>
+    </nav>
+
+    <div class="iframe-container">
+        <iframe src="cover.html" name="contentFrame"></iframe>
+    </div>
+
+</body>
+</html>
